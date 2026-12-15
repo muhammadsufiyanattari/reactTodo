@@ -54,7 +54,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1 className="heading">TODO</h1>
+      <h1 className="heading">TODO (List your Goals)</h1>
       <form id="todoForm" onSubmit={getValue}>
         <input
           type="text"
