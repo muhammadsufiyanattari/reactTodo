@@ -12,5 +12,5 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
-    base: '/reacttodo/',
+    base: '/reactTodo/',
 })
